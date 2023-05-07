@@ -33,7 +33,7 @@
     * Xem giá của sản phẩm.
     * Gửi yêu cầu đăng ký giữ chỗ sản phẩm.
 
-**Yêu cầu chức năng**
+## 3. Yêu cầu chức năng
 
   * Phần mềm admin quản lí:
 
