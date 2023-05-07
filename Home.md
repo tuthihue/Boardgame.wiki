@@ -38,7 +38,7 @@
   * Phần mềm admin quản lí:
 
     * Quản lí thông tin cá nhân của khách hàng.
-    
+    * * Hiển thị thông tin khách thuê: ID_KH, Tên_KH, CMND / CCCD, Số điện thoại, Địa chỉ, Điểm tích lũy, Độ uy tín của khách hàng
     * Cập nhật chỉnh sửa quy định khi thuê game.
     * Tạo các event giảm giá vào các dịp đặc biệt.
     * Độ bảo mật tài khoản cao.
