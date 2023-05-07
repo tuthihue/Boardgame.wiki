@@ -57,7 +57,7 @@
     * Gửi yêu cầu đăng ký giữ chỗ sản phẩm.
     * Yêu cầu tư vấn hỗ trợ từ quản trị viên.
 
-![Nhu cầu sử dụng web của khách hàng](https://github.com/Smililyy/Boardgame/blob/main/Screenshot%202023-05-07%20114456.png)
+![Nhu cầu sử dụng web của khách hàng](https://github.com/Smililyy/Boardgame/blob/main/Yeu-cau-sd.png)
 
 
 
