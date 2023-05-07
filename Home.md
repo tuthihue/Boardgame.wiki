@@ -40,38 +40,37 @@
 ## 3. Yêu cầu chức năng
 
 **Phần mềm quản lý của admin:**
+  * Quản lí thông tin cá nhân của khách hàng.
+    * Hiển thị thông tin khách thuê: ID_KH, Tên_KH, CMND / CCCD, Số điện thoại, Địa chỉ, Điểm tích lũy, Độ uy tín của khách hàng, loại khách hàng.
+    * Tìm kiếm khách hàng theo tên, địa chỉ,... 
+    * Thêm, xóa, sửa thông tin khách hàng.
 
-    * Quản lí thông tin cá nhân của khách hàng.
-       - Hiển thị thông tin khách thuê: ID_KH, Tên_KH, CMND / CCCD, Số điện thoại, Địa chỉ, Điểm tích lũy, Độ uy tín của khách hàng, loại khách hàng.
-       - Tìm kiếm khách hàng theo tên, địa chỉ,... 
-       - Thêm, xóa, sửa thông tin khách hàng.
-    * Quản lý BoardGame
-       - Hiển thị thông tin của boardGame: ID_BG, Tên_BG, số người chơi, số lượng tồn kho, số lượng ban đầu, thể loại, số người chơi, mô tả, độ tuổi, giá, điểm quy đổi.
-       - Tìm kiếm các BG theo tên, thể loại,..
-       - Thêm, xóa, sửa thông tin BoardGame.
-    * 
+  * Quản lý BoardGame
+    *  Hiển thị thông tin của boardGame: ID_BG, Tên_BG, số người chơi, số lượng tồn kho, số lượng ban đầu, thể loại, số người chơi, mô tả, độ tuổi, giá, điểm quy đổi.
+    *  Tìm kiếm các BG theo tên, thể loại,..
+    *  Thêm, xóa, sửa thông tin BoardGame.
+  * 
 
-    *  Quản lý chi tiết cho thuê
-    *  Chiếc khấu cho khách hàng
-    * Báo cáo doanh thu.
-       - Truy vấn và thống kê doanh số, báo cáo tồn kho của các BG theo tháng, năm.
-       - In ấn báo cáo
+  *  Quản lý chi tiết cho thuê
+  *  Chiếc khấu cho khách hàng
+  * Báo cáo doanh thu.
+    * Truy vấn và thống kê doanh số, báo cáo tồn kho của các BG theo tháng, năm.
+    * In ấn báo cáo
     
-    * 
-    * Tích điểm , tặng voucher cho khách hàng.
+  * 
+  * Tích điểm , tặng voucher cho khách hàng.
 
 **Website Khách hàng sử dụng:**
-
-    * Cập nhật, chỉnh sửa thông tin cá nhân (tài khoản, mật khẩu,...).
-    * Hiển thị game hot hiện tại , các game được khuyến mãi.
-    * Thông tin game ( thể loại, số lượng người chơi ,...)
-    * Xem danh sách các game (các game được chia theo từng thể loại).
-    * Xem tình trạng game(còn hay đã hết).
-    * Xem giá của sản phẩm.
-    * Thông tin điểm tích lũy.
-    * Gửi yêu cầu đăng ký giữ chỗ sản phẩm.
-    * Yêu cầu tư vấn hỗ trợ từ quản trị viên.
-    * Hiển thị quy định khi thuê game.
+  * Cập nhật, chỉnh sửa thông tin cá nhân (tài khoản, mật khẩu,...).
+  * Hiển thị game hot hiện tại , các game được khuyến mãi.
+  * Thông tin game ( thể loại, số lượng người chơi ,...)
+  * Xem danh sách các game (các game được chia theo từng thể loại).
+  * Xem tình trạng game(còn hay đã hết).
+  * Xem giá của sản phẩm.
+  * Thông tin điểm tích lũy.
+  * Gửi yêu cầu đăng ký giữ chỗ sản phẩm.
+  * Yêu cầu tư vấn hỗ trợ từ quản trị viên.
+  * Hiển thị quy định khi thuê game.
 
 
 
