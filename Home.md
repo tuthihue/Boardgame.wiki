@@ -1,4 +1,4 @@
-# Student Management
+# BoardGame Management
 Ứng dụng quản lý bán boardgame
 ## 1. Thành viên thực hiện
 **Thông tin chi tiết các thành viên**
