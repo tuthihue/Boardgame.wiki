@@ -49,16 +49,30 @@
     *  Hiển thị thông tin của boardGame: ID_BG, Tên_BG, số người chơi, số lượng tồn kho, số lượng ban đầu, thể loại, số người chơi, mô tả, độ tuổi, giá, điểm quy đổi.
     *  Tìm kiếm các BG theo tên, thể loại,..
     *  Thêm, xóa, sửa thông tin BoardGame.
-  * 
-
   *  Quản lý chi tiết cho thuê
+     * Hiển thị các thông tin: ID BoardGame thuê, ID_KH ,số lượng, số ngày cho thuê, Tổng cộng tiền, điểm quy đổi, điểm tích lũy.
+     * In chi tiết cho thuê.
+     <p>
+   > Tổng cộng tiền: 
+    <p>Dưới 3 ngày: Mức giá thuê trả 100% chi phí + tiền phạt nếu quá hạn
+    <p>Dưới 7 ngày: Mức giá thuê trả 95% chi phí + tiền phạt nếu quá hạn
+    <p>Dưới 30 ngày: Mức giá thuê trả 80% chi phí + tiền phạt nếu quá hạn
+    <p>Giảm 50% tiền cọc ưu đãi cho khách hàng thuê trên 3 tháng
+    <p>Quy đổi điểm:
+    <p>Thuê board game với mỗi 10.000 đồng = 1 điểm<p>
+
   *  Chiếc khấu cho khách hàng
+     * Điểm thuê game point (có chức năng đổi 10 point = 1 lần thuê board game trong danh sách cho trước miễn phí trong 1 ngày)
+     * Đổi số điểm tương ứng để thuê game
   * Báo cáo doanh thu.
     * Truy vấn và thống kê doanh số, báo cáo tồn kho của các BG theo tháng, năm.
     * In ấn báo cáo
-    
-  * 
   * Tích điểm , tặng voucher cho khách hàng.
+> Ưu đãi hội viên:
+<p>Cấp bạc: giảm 15% chi phí đã được giảm giá
+<p>Cấp vàng: giảm 20% chi phí đã được giảm giá
+<p>Cấp Bạch kim: giảm 25% chi phí đã được giảm giá
+<p>Cấp Kim cương: giảm 30% chi phí đã được giảm giá
 
 **Website Khách hàng sử dụng:**
   * Cập nhật, chỉnh sửa thông tin cá nhân (tài khoản, mật khẩu,...).
