@@ -33,6 +33,33 @@
     * Xem giá của sản phẩm.
     * Gửi yêu cầu đăng ký giữ chỗ sản phẩm.
 
+**Yêu cầu chức năng**
+
+  * Phần mềm admin quản lí:
+
+    * Quản lí thông tin cá nhân của khách hàng.
+    * Cập nhật chỉnh sửa quy định khi thuê game.
+    * Tạo các event giảm giá vào các dịp đặc biệt.
+    * Độ bảo mật tài khoản cao.
+    * Báo cáo doanh thu mỗi tháng.
+    * Lưu danh sách các khách hàng thân thiết để tặng quà.
+    * Tích điểm , tặng voucher cho khách hàng.
+
+  * Website Khách hàng sử dụng: 
+
+    * Cập nhật, chỉnh sửa thông tin cá nhân (tài khoản, mật khẩu,...).
+    * Hiển thị game hot hiện tại , các game được khuyến mãi.
+    * Thông tin game ( thể loại, số lượng người chơi ,...)
+    * Xem danh sách các game (các game được chia theo từng thể loại).
+    * Xem tình trạng game(còn hay đã hết).
+    * Xem giá của sản phẩm.
+    * Thông tin điểm tích lũy.
+    * Gửi yêu cầu đăng ký giữ chỗ sản phẩm.
+    * Yêu cầu tư vấn hỗ trợ từ quản trị viên.
+
+![Nhu cầu sử dụng web của khách hàng](https://github.com/Smililyy/Boardgame/blob/main/Screenshot%202023-05-07%20114456.png)
+
+
 
 
 
