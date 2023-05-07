@@ -68,11 +68,14 @@
     * Truy vấn và thống kê doanh số, báo cáo tồn kho của các BG theo tháng, năm.
     * In ấn báo cáo
   * Tích điểm , tặng voucher cho khách hàng.
-> Ưu đãi hội viên:
-<p>Cấp bạc: giảm 15% chi phí đã được giảm giá
-<p>Cấp vàng: giảm 20% chi phí đã được giảm giá
-<p>Cấp Bạch kim: giảm 25% chi phí đã được giảm giá
-<p>Cấp Kim cương: giảm 30% chi phí đã được giảm giá
+
+    <p>
+  > Ưu đãi hội viên:
+   <p>Cấp bạc: giảm 15% chi phí đã được giảm giá
+   <p>Cấp vàng: giảm 20% chi phí đã được giảm giá
+   <p>Cấp Bạch kim: giảm 25% chi phí đã được giảm giá
+   <p>Cấp Kim cương: giảm 30% chi phí đã được giảm giá 
+    <p>
 
 **Website Khách hàng sử dụng:**
   * Cập nhật, chỉnh sửa thông tin cá nhân (tài khoản, mật khẩu,...).
