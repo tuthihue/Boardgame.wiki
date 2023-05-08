@@ -34,7 +34,7 @@
     * Gửi yêu cầu đăng ký giữ chỗ sản phẩm.
 
 
-![Nhu cầu sử dụng web của khách hàng](https://github.com/Smililyy/Boardgame/blob/main/Yeu-cau-sd.png)
+
 
 
 ## 3. Yêu cầu chức năng
