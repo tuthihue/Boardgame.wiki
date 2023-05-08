@@ -13,7 +13,7 @@
 ## 2. Mục đích xây dựng và khảo sát nhu cầu 
 
 **Mục đích xây dựng ứng dụng**
-  * Xây dựng một nền tảng liên quan đến việc bán boardgame cho khách hàng, giúp khách hàng tiếp cận đến việc mua sắm, tham khảo , theo dõi... liên quan đến boardgame.
+  * Xây dựng một nền tảng liên quan đến việc bán boardgame cho khách hàng, giúp khách hàng tiếp cận đến việc thuê, tham khảo , theo dõi... liên quan đến boardgame.
   * Nâng cao khả năng bảo mật, tính minh bạch trong việc buôn bán sản phẩm.
   * Thay thế các ứng dụng quản lý lỗi thời.
 
