@@ -1,4 +1,5 @@
-![Biểu đồ không có tiêu đề drawio](https://github.com/Smililyy/Boardgame/assets/96618295/3efd12e0-dff5-459b-b124-388e35e9191e)
+
+![Biểu đồ không có tiêu đề drawio (1)](https://github.com/Smililyy/Boardgame/assets/96618295/384d8c88-fb27-49d8-b9f8-6d098ccdf480)
 
 link sửa biểu đồ : https://drive.google.com/file/d/1yxjxzGvio0n1xXx9BUuA2JYGpQlPqdgc/view?usp=sharing
 
