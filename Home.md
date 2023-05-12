@@ -77,6 +77,28 @@
    <p>Cấp Kim cương: giảm 30% chi phí đã được giảm giá 
     <p>
 
+  * Quản lý phần mềm
+     * Đăng nhập: những người quản lý sẽ đăng nhập bằng hệ thống vào tài khoản mật khẩu của mình
+     * Đăng xuất: sau khi thực hiện các công việc trên phần mềm, chủ cửa hàng có thể thoát khỏi tài khoản
+     * Đổi mật khẩu: Sử dụng số điện thoại hoặc email mã sẽ được gửi về và nhập vào để có thể đổi được mật khẩu.
+     * Cấp quyền cho thành viên quản lý
+     * Cập nhật, chỉnh sửa quy định thuê game
+  * Quản lý sản phẩm:(mã sản phẩm, tên sản phẩm,giá)
+     * Thêm ,sửa , xóa sản phẩm
+     * Hiển thị thông tin các sản phẩm, gồm hình ảnh, giá , số lượng còn lại…
+     * Tìm kiếm sản phẩm theo tên, loại, ..
+
+  * Quản lý Đơn hàng:(mã đơn hàng,mã sản phẩm,tên người thuê, tên sản phẩm, số lượng ,tổng tiền)
+     * Hiển thị thông tin đơn hàng như mã sản phẩm,tên người thuê, tên sản phẩm, số lượng ,tổng tiền 
+     * Tìm kiếm đơn hàng theo mã đơn hàng, tên người thuê
+  * Quản lý khách hàng
+     * Thêm ,sửa , xóa khách hàng (ví dụ thêm 1 tài khoản, sửa thông tin khách hàng, xóa 1 tài khoản)
+     * Hiển thị thông tin khách hàng : Tên, giới tính, ngày sinh, CMND / CCCD, Số điện thoại, Địa chỉ, email, tài khoản, mật khẩu.
+     * Tìm kiếm khách hàng theo Tên, CMND/CCCD, số điện thoại, email
+     * Tổng số tiền đã nạp
+
+
+
 **Website Khách hàng sử dụng:**
   * Cập nhật, chỉnh sửa thông tin cá nhân (tài khoản, mật khẩu,...).
   * Hiển thị game hot hiện tại , các game được khuyến mãi.
