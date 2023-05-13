@@ -1,0 +1,18 @@
+* Với tư cách chủ cửa hàng, tôi muốn một trang web bán hàng tin cây, dễ sử dụng.
+* Với tư cách chủ cửa hàng, tôi muốn có thể cập nhật thông tin các khách hàng đã sử dụng dịch vụ của cửa hàng,
+* Với tư cách là chủ cửa hàng, tôi muốn xem doanh thu định kỳ và số lượng sản phẩm được thuê
+* Với tư cách là chủ cửa hàng, tôi muốn được xem số lượng các thành phần đã mất trong 
+* một board game và chi tiết về thành phần đó
+* Với tư cách là chủ cửa hàng, tôi muốn được biết có bao nhiêu loại board game
+* Với tư cách là chủ cửa hàng, tôi muốn biết giá cả của từng loại boardgame
+* Với tư cách là chủ cửa hàng, tôi muốn thấy tình trạng của từng board game
+* Với tư cách là chủ cửa hàng, tôi muốn thấy thống kê định kỳ về số lượng người thuê
+* Với tư cách là chủ cửa hàng, tôi muốn thấy số lượng người thuê theo từng loại boardgame
+* Với tư cách là chủ cửa hàng, tôi muốn thấy thống kê số lượng cũng như phần trăm mất một thành phần của từng loại board game
+* Với tư cách là chủ cửa hàng, tôi muốn thấy thống kê số lượng người đặt cọc định kỳ 
+* Với tư cách là chủ cửa hàng, tôi muốn thấy thống kê phần trăm người dùng bỏ cọc trên tổng số lượng người đặt cọc 
+* Với tư cách là chủ cửa hàng, tôi muốn được xem thông tin của khách hàng : tên người dùng, giới tính, ngày sinh, địa chỉ, điện thoại,email, cmnd/cccd , ngày đăng ký, điểm tích lũy, mật khẩu, loại người dùng.
+* Với tư cách chủ cửa hàng, tôi muốn được thêm chương trình khuyến mãi : tên khuyến mãi, hình, nội dung, ngày bắt đầu, ngày kết thúc.
+* Với tư cách là chủ cửa hàng, tôi muốn trang được bảo mật
+* Với tư cách là chủ cửa hàng, tôi muốn được thao tác thêm, xóa  hoặc chỉnh sửa board game : Thông tin mô tả về boardgame, số người chơi, gói mở rộng (DLC), giá cả thuê, giá trị sản phẩm, số lượng của từng thành phần trong board game
+* Với tư cách là chủ cửa hàng, tôi muốn được thêm, xóa và cấp quyền cho thành viên quản trị.
