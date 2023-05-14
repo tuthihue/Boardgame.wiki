@@ -1,1 +1,2 @@
-| STT | Người dùng | Phần mềm |
+## Yêu cầu chức năng
+
