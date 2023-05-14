@@ -20,3 +20,5 @@ Product backlog là danh sách các hạng mục công việc hoặc tính năng
 |3. |Tạo tài khoản, Đăng nhập| Nếu như chưa có tài khoản, Khách hàng sẽ click vào SignUp và nhập các thông tin như: Họ và tên, ngày sinh,<br /> số điện thoại,  CCCD, tài khoản, mật khẩu, nhập lại mật khẩu và sẽ lưu lại ở trong CSDL cho dễ quản lý.<br/> Nếu như đã có tài khoản khách hàng chỉ cần  click vào Login và nhập tài khoản mật khẩu để đăng nhập|
 |4. | Thanh công cụ lọc, tìm kiếm| Tạo công cụ tìm kiếm  theo tên game, mã game, hoặc sử dung công cụ lọc theo loại game, số người chơi, độ tuổi,.. <br/> để có thể tìm kiếm được game phù hợp với yêu cầu với thời gian ít hơn hiệu quả hơn.|
 |5. |Chỉnh sửa thông tin cá nhân| Thông tin của khách hàng được lưu trữ trong cơ sở dữ liệu nên khi chỉnh sửa sẽ có những điều kiện ràng buộc từ <br/> quản trị viên như mật khẩu có ít nhất 8 kí tự, tên phải viết hoa,... Nếu nhập sai sẽ không sửa được thông tin.|
+|6. | Cổng nạp tiền|
+
