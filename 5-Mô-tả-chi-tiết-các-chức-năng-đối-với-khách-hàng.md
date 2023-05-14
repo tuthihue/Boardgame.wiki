@@ -12,6 +12,8 @@ Với tư cách là khách hàng, tôi muốn mình có thể đăng ký/ đăng
 
 Với tư cách là khách hàng, tôi muốn thêm các sản phẩm vào giỏ hàng của mình.
 
+Với tư cách là khách hàng, tôi muốn xem số điểm thưởng tích lũy của mình tại cửa hàng
+
 ## 3 Tính năng tìm kiếm và lọc sản phẩm
 
 Với tư cách là khách hàng, tôi muốn xem thông tin của BoardGame,  tên game, giá thuê, số người chơi, độ tuổi, thể loại ,số lượng, thời lượng chơi, tình trạng (còn hàng hay đã hết), số điểm quy đổi của từng loại boardgame
@@ -27,10 +29,6 @@ Với tư cách là khách hàng tôi muốn có một vị trí hỗ trợ khá
 Với tư cách là khách hàng, tôi muốn được gửi báo giá, gửi chỗ BoardGame của tôi với cửa hàng và tôi có thể sẽ được lưu lại lịch sử thuê.
 
 Với tư cách khách hàng, tôi muốn biết các quy định khi thuê một boardgame tại cửa hàng.
-
-## 5 Tính năng tích lũy điểm 
-
-Với tư cách là khách hàng, tôi muốn xem số điểm thưởng tích lũy của mình tại cửa hàng
 
 ## Product Backlog
 Product backlog là danh sách các hạng mục công việc hoặc tính năng được ưu tiên giúp đáp ứng mục tiêu sản phẩm và đạt kỳ vọng của dự án
