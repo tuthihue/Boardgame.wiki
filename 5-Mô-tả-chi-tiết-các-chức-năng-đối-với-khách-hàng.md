@@ -1,4 +1,4 @@
-#5.1 Giao diện website
+# 5.1 Giao diện website
 
 ## Tên website:
 Trên giao diện website sẽ cho ta thấy tên website bán boardgame , việc này giúp ta tìm kiếm trang web một cách nhanh chóng.
