@@ -1,5 +1,5 @@
 # User story mà tính năng này giải quyết:
-## Khách hàng
+
 ## 1 Giao diện website 
 
 Với tư cách là khách hàng, tôi muốn hiển thị những game hot(nhiều lượt thuê), khuyến mãi(giảm giá ví dụ 20%) ở trang đầu tiên và dễ nhìn thấy, và xem được những ưu đãi riêng của mình.
@@ -31,9 +31,6 @@ Với tư cách khách hàng, tôi muốn biết các quy định khi thuê mộ
 ## 5 Tính năng tích lũy điểm 
 
 Với tư cách là khách hàng, tôi muốn xem số điểm thưởng tích lũy của mình tại cửa hàng
-# Chủ cửa hàng
-## 6 Tính năng quản lý 
-
 
 ## Product Backlog
 Product backlog là danh sách các hạng mục công việc hoặc tính năng được ưu tiên giúp đáp ứng mục tiêu sản phẩm và đạt kỳ vọng của dự án
