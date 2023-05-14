@@ -1,4 +1,4 @@
-User story ứng với các tính năng
+User story mà tính năng này giải quyết
 
 Quản lý trang web:
 
