@@ -20,3 +20,8 @@ link xuất bản đồ thị: https://viewer.diagrams.net/index.html?tags=%7B%7
 * Với tư cách là chủ cửa hàng, tôi muốn trang được bảo mật
 * Với tư cách là chủ cửa hàng, tôi muốn được thao tác thêm, xóa  hoặc chỉnh sửa board game : Thông tin mô tả về boardgame, số người chơi, gói mở rộng (DLC), giá cả thuê, giá trị sản phẩm, số lượng của từng thành phần trong board game
 * Với tư cách là chủ cửa hàng, tôi muốn được thêm, xóa và cấp quyền cho thành viên quản trị.
+* Với tư cách là chủ cửa hàng tôi muốn thống kê xem số lượng khách hàng trong một chương trình / sự kiện nào đó có tăng so với kỳ trước không
+* Với tư cách là chủ cửa hàng tôi muốn xem lợi nhuận từ quảng cáo
+* Với tư cách là chủ cửa hàng tôi muốn xem chi phí cho quảng cáo
+* Với tư cách là chủ cửa hàng tôi muốn xem chi phí mua mới sản phẩm
+* Với tư cách là chủ cửa hàng tôi muốn xem chi phí thay thế / mua mới bộ phận của boardgame
