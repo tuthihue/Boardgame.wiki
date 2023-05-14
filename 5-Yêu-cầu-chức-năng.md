@@ -15,62 +15,12 @@
   * Thanh toán: Sau khi đặt hàng thì khách hàng thanh toán trực tiếp tại cửa hàng.
   * Phản hồi sản phẩm: Khách hàng có thể để lại các đánh giá về sản phẩm.
 
-## Phần mềm quản lý của chủ cửa hàng
-  * Quản lí thông tin cá nhân của khách hàng.
-    * Hiển thị thông tin khách thuê: ID_KH, Tên_KH, CMND / CCCD, Số điện thoại, Địa chỉ, Điểm tích lũy, Độ uy tín của khách hàng, loại khách hàng.
-    * Tìm kiếm khách hàng theo tên, địa chỉ,... 
-    * Thêm, xóa, sửa thông tin khách hàng.
+## Chủ cửa hàng: Có tất cả chức năng của User: bổ sung thêm các chức năng:
 
-  * Quản lý BoardGame
-    *  Hiển thị thông tin của boardGame: ID_BG, Tên_BG, số người chơi, số lượng tồn kho, số lượng ban đầu, thể loại, số người chơi, mô tả, độ tuổi, giá, điểm quy đổi.
-    *  Tìm kiếm các BG theo tên, thể loại,..
-    *  Thêm, xóa, sửa thông tin BoardGame.
-  *  Quản lý chi tiết cho thuê
-     * Hiển thị các thông tin: ID BoardGame thuê, ID_KH ,số lượng, số ngày cho thuê, Tổng cộng tiền, điểm quy đổi, điểm tích lũy.
-     * In chi tiết cho thuê.
-     <p>
-   > Tổng cộng tiền: 
-    <p>Dưới 3 ngày: Mức giá thuê trả 100% chi phí + tiền phạt nếu quá hạn
-    <p>Dưới 7 ngày: Mức giá thuê trả 95% chi phí + tiền phạt nếu quá hạn
-    <p>Dưới 30 ngày: Mức giá thuê trả 80% chi phí + tiền phạt nếu quá hạn
-    <p>Giảm 50% tiền cọc ưu đãi cho khách hàng thuê trên 3 tháng
-    <p>Quy đổi điểm:
-    <p>Thuê board game với mỗi 10.000 đồng = 1 điểm<p>
-
-  *  Chiếc khấu cho khách hàng
-     * Điểm thuê game point (có chức năng đổi 10 point = 1 lần thuê board game trong danh sách cho trước miễn phí trong 1 ngày)
-     * Đổi số điểm tương ứng để thuê game
-  * Báo cáo doanh thu.
-    * Truy vấn và thống kê doanh số, báo cáo tồn kho của các BG theo tháng, năm.
-    * In ấn báo cáo
-  * Tích điểm , tặng voucher cho khách hàng.
-
-    <p>
-  > Ưu đãi hội viên:
-   <p>Cấp bạc: giảm 15% chi phí đã được giảm giá
-   <p>Cấp vàng: giảm 20% chi phí đã được giảm giá
-   <p>Cấp Bạch kim: giảm 25% chi phí đã được giảm giá
-   <p>Cấp Kim cương: giảm 30% chi phí đã được giảm giá 
-    <p>
-
-  * Quản lý phần mềm
-     * Đăng nhập: những người quản lý sẽ đăng nhập bằng hệ thống vào tài khoản mật khẩu của mình
-     * Đăng xuất: sau khi thực hiện các công việc trên phần mềm, chủ cửa hàng có thể thoát khỏi tài khoản
-     * Đổi mật khẩu: Sử dụng số điện thoại hoặc email mã sẽ được gửi về và nhập vào để có thể đổi được mật khẩu.
-     * Cấp quyền cho thành viên quản lý
-     * Cập nhật, chỉnh sửa quy định thuê game
-  * Quản lý sản phẩm:(mã sản phẩm, tên sản phẩm,giá)
-     * Thêm ,sửa , xóa sản phẩm
-     * Hiển thị thông tin các sản phẩm, gồm hình ảnh, giá , số lượng còn lại…
-     * Tìm kiếm sản phẩm theo tên, loại, ..
-
-  * Quản lý Đơn hàng:(mã đơn hàng,mã sản phẩm,tên người thuê, tên sản phẩm, số lượng ,tổng tiền)
-     * Hiển thị thông tin đơn hàng như mã sản phẩm,tên người thuê, tên sản phẩm, số lượng ,tổng tiền 
-     * Tìm kiếm đơn hàng theo mã đơn hàng, tên người thuê
-  * Quản lý khách hàng
-     * Thêm ,sửa , xóa khách hàng (ví dụ thêm 1 tài khoản, sửa thông tin khách hàng, xóa 1 tài khoản)
-     * Hiển thị thông tin khách hàng : Tên, giới tính, ngày sinh, CMND / CCCD, Số điện thoại, Địa chỉ, email, tài khoản, mật khẩu.
-     * Tìm kiếm khách hàng theo Tên, CMND/CCCD, số điện thoại, email
-     * Tổng số tiền đã nạp
+  * Thêm/Xóa/Cập nhật thông tin sản: Chủ cửa hàng đăng nhập hệ thống riêng dành cho quản lý bán boardgame, thực hiện các thao tác thêm/xóa/cập nhật với đầy đủ thông tin sản phẩm.
+  * Quản lý đơn đặt hàng: Kiểm tra số lượng đơn hàng, chốt đơn, mã đơn, tên người thuê,...
+  * Phản hồi các thông tin liên quan đến sản phẩm khách hàng: Phản hồi các thông tin từng sản phẩm nếu có feedback nếu có feedback từ khách hàng ở mục sản phẩm.
+  * Xem thống kê doanh thu: Chủ cửa hàng nắm bắt các hoạt động trên web, xem được chi tiết trong kê doanh thu.
+  * Kiểm tra số lượng hàng tồn kho: Chủ cửa hàng nắm bắt được tình trạng số lượng sản phẩm để trang web có thể hoạt động một cách ổn định không bị gặp các tình trạng thiếu hụt sản phẩm hay các vấn đề liên quan khác.
 
 
