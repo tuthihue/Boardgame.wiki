@@ -14,4 +14,9 @@ Bên cạnh đó Chủ cửa hàng sẽ có nhiều lợi ích hơn ví dụ nh�
 | 4 | 21522592 | Nguyễn Trần Hội Thắng | TMCL2021 |
 # GIẢNG VIÊN HƯỚNG DẪN
 Thầy Đinh Nguyễn Anh Dũng
+
 Email: [dungdna@uit.edu.vn](mailto:dungdna@uit.edu.vn)
+# Giới thiệu về Wiki
+Trang wiki trên GitHub của dự án quản lý cho thuê boardgame là trang cung thông tin cuả các vấn đề liên quan đến dự án. Thông qua wiki này, người dùng có thể hiểu rõ mục tiêu, chức năng và chi tiết triển khai của website cho thuê board game.
+
+Wiki sẽ cung cấp các hướng dẫn chi tiết, giải thích để hỗ trợ những việc cần làm của dự án này và các thành viên dự án, người dùng  sử dụng hệ thống quản lý cho thuê boardgame một cách hiệu quả thông qua những mô tả chi tiết về các tính năng có trong dự án nhằm giúp người sử dụng, khách hàng có thể hiểu rõ được một cách chính sác, rõ ràng nhất. Nó nhằm giải quyết các thách thức, cập nhật quá trình làm việc và trình bày các quy trình làm việc được nhóm thực hiện, những khó khăn đang gặp phải, phân chia công việc từ đó tối ưu hóa được công việc được giao
