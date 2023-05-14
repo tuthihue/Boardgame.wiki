@@ -1,6 +1,7 @@
 
 ![Biểu đồ không có tiêu đề drawio (2)](https://github.com/Smililyy/Boardgame/assets/96618295/70abf9eb-f350-4026-9f04-dcf4f310691c)
 link chỉnh sửa: https://drive.google.com/file/d/15wi3aVcIsPrFkpy7m-rJ2sAktJdoRYlE/view?usp=sharing
+
 link xuất bản đồ thị: https://viewer.diagrams.net/index.html?tags=%7B%7D&highlight=0000ff&edit=_blank&layers=1&nav=1#G15wi3aVcIsPrFkpy7m-rJ2sAktJdoRYlE 
 
 * Với tư cách chủ cửa hàng, tôi muốn một trang web bán hàng tin cây, dễ sử dụng.
