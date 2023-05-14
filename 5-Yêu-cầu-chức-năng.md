@@ -1,3 +1,5 @@
+# Khách hàng:
+
 ## Guest User:
 
   * Đăng ký tài khoản: Khi khách hàng muốn mua thì có thể thực hiện chức năng đăng ký để trở thành thành viên, tiến hành mua hàng.
@@ -15,7 +17,7 @@
   * Thanh toán: Sau khi đặt hàng thì khách hàng thanh toán trực tiếp tại cửa hàng.
   * Phản hồi sản phẩm: Khách hàng có thể để lại các đánh giá về sản phẩm.
 
-## Chủ cửa hàng: Có tất cả chức năng của User: bổ sung thêm các chức năng:
+# Chủ cửa hàng: Có tất cả chức năng của User: bổ sung thêm các chức năng:
 
   * Thêm/Xóa/Cập nhật thông tin sản: Chủ cửa hàng đăng nhập hệ thống riêng dành cho quản lý bán boardgame, thực hiện các thao tác thêm/xóa/cập nhật với đầy đủ thông tin sản phẩm.
   * Quản lý đơn đặt hàng: Kiểm tra số lượng đơn hàng, chốt đơn, mã đơn, tên người thuê,...
