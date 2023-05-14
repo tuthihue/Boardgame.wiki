@@ -10,5 +10,5 @@
 * Với tư cách khách hàng, tôi muốn có thể tìm kiếm sản phẩm boardgame dễ dàng với bộ lọc(thể loại, độ tuổi, giá…).
 * Với tư cách là khách hàng, tôi muốn thêm các sản phẩm vào giỏ hàng của mình.
 
-image(https://github.com/Smililyy/Boardgame/assets/96618295/384d8c88-fb27-49d8-b9f8-6d098ccdf480)
+![usercase](https://github.com/Smililyy/Boardgame/assets/96618295/384d8c88-fb27-49d8-b9f8-6d098ccdf480)
 
