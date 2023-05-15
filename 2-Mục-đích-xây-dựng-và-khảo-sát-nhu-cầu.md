@@ -2,6 +2,8 @@
   * Xây dựng một nền tảng liên quan đến việc bán boardgame cho khách hàng, giúp khách hàng tiếp cận đến việc thuê, tham khảo , theo dõi... liên quan đến boardgame.
   * Nâng cao khả năng bảo mật, tính minh bạch trong việc cho thuê sản phẩm.
   * Thay thế các ứng dụng quản lý lỗi thời.
+  * Giúp khách hàng có thể quan sát dễ dàng, nhiều sự lựa chọn được sắp xếp logic, có lợi đối với những khách hàng có vị trí địa lý xa cửa hàng
+  * Giúp chủ cửa  hàng dễ dàng kiểm soát, theo dõi , tiết kiệm chi phí vận hàng 
 
 # Khảo sát nhu cầu
 
