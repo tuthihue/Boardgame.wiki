@@ -4,13 +4,13 @@
 |1. | Muốn một trang web bán hàng tin cây, dễ sử dụng|
 |2. | Cập nhật thông tin các khách hàng đã sử dụng dịch vụ của cửa hàng| Quản lý thông tin khách hàng|
 |3. | Muốn xem doanh thu định kỳ và số lượng sản phẩm được thuê| Thống kê doanh thu|
-|4. |Với tư cách là chủ cửa hàng, tôi muốn được xem số lượng các board game đang được thuê, còn tồn.
-|5. |Với tư cách là chủ cửa hàng, tôi muốn được biết có bao nhiêu loại board game, giá cả, chi tiết của các boardgame
-|6. |Với tư cách là chủ cửa hàng, tôi muốn thấy thống kê định kỳ về số lượng người thuê
-|7. |Với tư cách là chủ cửa hàng, tôi muốn thấy thống kê phần trăm người dùng bỏ cọc trên tổng số lượng người đặt cọc
-|8. |Với tư cách chủ cửa hàng, tôi muốn được thêm chương trình khuyến mãi : tên khuyến mãi, hình, nội dung, ngày bắt đầu, ngày kết thúc.
-|9. |Với tư cách là chủ cửa hàng, tôi muốn được xem thông tin của khách hàng : tên người dùng, giới tính, ngày sinh, địa chỉ, điện thoại, <br /> email, cmnd/cccd , ngày đăng ký, điểm tích lũy, mật khẩu, loại người dùng.
-|10. |Với tư cách là chủ cửa hàng, tôi muốn được thao tác thêm, xóa  hoặc chỉnh sửa board game: Thông tin mô tả về boardgame, số người chơi, <br /> gói mở rộng (DLC), giá cả thuê, giá trị sản phẩm, số lượng của từng thành phần trong board game
+|4. | Muốn được xem số lượng các board game đang được thuê, còn tồn.
+|5. | Muốn được biết có bao nhiêu loại board game, giá cả, chi tiết của các boardgame
+|6. | Muốn thấy thống kê định kỳ về số lượng người thuê
+|7. | Mốn thấy thống kê phần trăm người dùng bỏ cọc trên tổng số lượng người đặt cọc
+|8. | Muốn được thêm chương trình khuyến mãi : tên khuyến mãi, hình, nội dung, ngày bắt đầu, ngày kết thúc.
+|9. | Muốn được xem thông tin của khách hàng : tên người dùng, giới tính, ngày sinh, địa chỉ, điện thoại, email, cmnd/cccd , <br /> ngày đăng ký, điểm tích lũy, mật khẩu, loại người dùng.
+|10. |Với tư cách là chủ cửa hàng, tôi muốn được thao tác thêm, xóa  hoặc chỉnh sửa board game:<br /> Thông tin mô tả về boardgame, số người chơi, gói mở rộng (DLC), giá cả thuê, giá trị sản phẩm, số lượng của từng  <br /> thành phần trong board game
 
 
 ![Biểu đồ không có tiêu đề drawio (2)](https://github.com/Smililyy/Boardgame/assets/96618295/70abf9eb-f350-4026-9f04-dcf4f310691c)
