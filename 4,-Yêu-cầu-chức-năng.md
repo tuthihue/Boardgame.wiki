@@ -6,6 +6,7 @@
 |3. | Quản lí đơn hàng|Chủ cửa hàng có thể xem các đơn hàng có thông tin như: mã đơn hàng,mã sản phẩm,tên người thuê, tên sản phẩm, số lượng ,tổng tiền. Tìm kiếm đơn hàng theo mã đơn hàng, tên người thuê. <br /> Hệ thống tự động cộng điểm tích lũy cho khách hàng đã thuê sản phẩm của cửa hàng. |
 |4. | Quản lí khách hàng|Thông tin khách hàng bao gồm: Họ tên, giới tính, ngày sinh, CCCD, số điện thoại, email, <br /> tài khoản, mật khẩu, tổng tiền nạp. Các thao tác của admin: thêm, xóa, sửa khách hàng. |
 |5. | Quản lí công cụ tìm kiếm| Các thao tác: thêm, xóa, sửa các tác vụ lọc, tìm kiếm về:  <br />* Khách hàng: theo tên, email,...  <br />*  Sản phẩm: theo mã sản phẩm, tên sản phẩm,.. <br /> * Đơn hàng: mã đơn hàng, tên người thuê,…|
+|6. | Quản lí đơn thuê Boardgame| Các thao tác: tạo đơn hàng, cập nhất trạng thái đơn. <br /> Chức năng quản lý thuê board game cho chủ cửa hàng giúp quản lý các hoạt động liên quan đến việc cho thuê và quản lý board game trong cửa hàng. |
 
 ## Yêu cầu của khách hàng:
 |STT| Yêu cầu         |Mô tả                                                                      | Ghi chú                          |
