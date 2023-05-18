@@ -6,7 +6,9 @@
 
 Với tư cách khách hàng chơi boardgame, tôi muốn thường xuyên cập nhật thông tin sản phẩm boardgame hot và mới nhất.
 
-## 2 Tính năng đăng kí , đăng nhập, hồ sơ khách hàng
+## 2 Tính năng đăng nhập khách hàng
+
+[5.10 Chức năng đăng nhập khách ](https://github.com/Smililyy/Boardgame/wiki/5.10-Ch%E1%BB%A9c-n%C4%83ng-%C4%91%C4%83ng-nh%E1%BA%ADp)
 
 Với tư cách là khách hàng, tôi muốn mình có thể đăng ký/ đăng nhập/ xem/ chỉnh sửa thông tin cá nhân của mình: Tên, giới tính, ngày sinh, CMND / CCCD, Số điện thoại, Địa chỉ.
 
