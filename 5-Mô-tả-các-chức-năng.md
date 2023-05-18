@@ -59,6 +59,7 @@ Với tư cách khách hàng, tôi muốn biết các quy định khi thuê mộ
 
 ## 3 Tính năng quản lí sản phẩm: 
   * **US.10** Với tư cách là chủ cửa hàng, tôi muốn được thao tác thêm, xóa hoặc chỉnh sửa board game: Thông tin mô tả về boardgame, giá cả thuê, số lượng 
+
   [5.11 Tính năng quản lí sản phẩm](https://github.com/Smililyy/Boardgame/wiki/5.11-Qu%E1%BA%A3n-l%C3%AD-s%E1%BA%A3n-ph%E1%BA%A9m)
 
 ## 4 Tính năng thuê, trả và quy định về boardgame
