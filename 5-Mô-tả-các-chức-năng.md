@@ -6,17 +6,16 @@
 
 [5.1 Giao diện website](https://github.com/Smililyy/Boardgame/wiki/5.1--Giao-di%E1%BB%87n-website)
 
-Với tư cách khách hàng chơi boardgame, tôi muốn thường xuyên cập nhật thông tin sản phẩm boardgame hot và mới nhất.
+  * **US.5** Với tư cách là khách hàng, tôi muốn hiển thị những game hot(nhiều lượt thuê), khuyến mãi(giảm giá ví dụ 20%) ở trang đầu tiên và dễ nhìn thấy, và xem được những ưu đãi riêng của mình.
+  * **US.9** Với tư cách khách hàng chơi boardgame, tôi muốn thường xuyên cập nhật thông tin sản phẩm boardgame hot và mới nhất.
 
-## 2 Tính năng đăng nhập khách hàng
+## 2 Tính năng đăng nhập, cập nhật, chỉnh sửa 
 
-[5.10 Chức năng đăng nhập khách ](https://github.com/Smililyy/Boardgame/wiki/5.10-Ch%E1%BB%A9c-n%C4%83ng-%C4%91%C4%83ng-nh%E1%BA%ADp)
+[5.10 Chức năng đăng nhập khách hàng ](https://github.com/Smililyy/Boardgame/wiki/5.10-Ch%E1%BB%A9c-n%C4%83ng-%C4%91%C4%83ng-nh%E1%BA%ADp)
 
-Với tư cách là khách hàng, tôi muốn mình có thể đăng ký/ đăng nhập/ xem/ chỉnh sửa thông tin cá nhân của mình: Tên, giới tính, ngày sinh, CMND / CCCD, Số điện thoại, Địa chỉ.
+[5.8 Cập nhật thông tin khách hàng](https://github.com/Smililyy/Boardgame/wiki/5.8-C%E1%BA%ADp-nh%E1%BA%ADt-th%C3%B4ng-tin-kh%C3%A1ch-h%C3%A0ng)
 
-Với tư cách là khách hàng, tôi muốn thêm các sản phẩm vào giỏ hàng của mình.
-
-Với tư cách là khách hàng, tôi muốn xem số điểm thưởng tích lũy của mình tại cửa hàng
+Với tư cách là khách hàng, tôi muốn mình có thể đăng nhập/ cập nhật/ chỉnh sửa thông tin cá nhân của mình: tên, số điện thoại, email.
 
 ## 3 Tính năng tìm kiếm và lọc sản phẩm
 
