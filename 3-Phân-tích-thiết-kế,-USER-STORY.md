@@ -1,5 +1,5 @@
 # User story Chủ cửa hàng
-|STT|Mô tả                     | Ghi chú|
+|STT|Mô tả                     | Ghi chú   |
 |---|--------------------------|----------------------------------------|
 |1. | Muốn một trang web bán hàng tin cây, dễ sử dụng| |
 |2. | Cập nhật thông tin các khách hàng đã sử dụng dịch vụ của cửa hàng| |
@@ -23,7 +23,7 @@ link xuất bản đồ thị: https://viewer.diagrams.net/index.html?tags=%7B%7
 link xuất bản: https://viewer.diagrams.net/?tags=%7B%7D&highlight=0000ff&edit=_blank&layers=1&nav=1&title=Use%20case%20kh%C3%A1ch%20h%C3%A0ng#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D1yxjxzGvio0n1xXx9BUuA2JYGpQlPqdgc%26export%3Ddownload
 link chỉnh sửa: https://drive.google.com/file/d/1yxjxzGvio0n1xXx9BUuA2JYGpQlPqdgc/view?usp=sharing
 # User story Khách hàng
-|STT|Mô tả  | Ghi chú|
+|STT|Mô tả  | Ghi chú |
 |---|--------------------------|----------------------------------------|
 |1. |Với tư cách là khách hàng, tôi muốn mình có thể đăng ký / đăng nhập/xem/ chỉnh sửa thông tin cá nhân của mình: Tên, giới tính, ngày sinh, CMND / CCCD, Số điện thoại, Địa chỉ.||
 |2. |Với tư cách là khách hàng, tôi muốn xem thông tin của BoardGame,  tên game, giá thuê, số người chơi, độ tuổi, thể loại ,số lượng, thời lượng chơi, tình trạng (còn hàng hay đã hết), số điểm quy đổi của từng loại boardgame||
@@ -35,5 +35,4 @@ link chỉnh sửa: https://drive.google.com/file/d/1yxjxzGvio0n1xXx9BUuA2JYGpQl
 |8. |Với tư cách khách hàng, tôi muốn biết các quy định khi thuê một boardgame tại cửa hàng.||
 |9.|Với tư cách khách hàng chơi boardgame, tôi muốn thường xuyên cập nhật thông tin sản phẩm boardgame hot và mới nhất.||
 |10.| Với tư cách khách hàng, tôi muốn có thể tìm kiếm sản phẩm boardgame dễ dàng với bộ lọc(thể loại, độ tuổi, giá…).||
-|11.|Với tư cách là khách hàng, tôi muốn thêm các sản phẩm vào giỏ hàng của mình.
-||
+|11.|Với tư cách là khách hàng, tôi muốn thêm các sản phẩm vào giỏ hàng của mình.||
