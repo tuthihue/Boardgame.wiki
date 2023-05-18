@@ -9,8 +9,9 @@
 |6. | Muốn thấy thống kê định kỳ về số lượng người thuê
 |7. | Muốn thấy thống kê phần trăm người dùng bỏ cọc trên tổng số lượng người đặt cọc
 |8. | Muốn được thêm chương trình khuyến mãi : tên khuyến mãi, hình, nội dung, ngày bắt đầu, ngày kết thúc.
-|9. | Muốn được xem thông tin của khách hàng : tên người dùng, giới tính, ngày sinh, địa chỉ, điện thoại, email, cmnd/cccd , <br /> ngày đăng ký, điểm tích lũy, mật khẩu, loại người dùng.
-|10. |Với tư cách là chủ cửa hàng, tôi muốn được thao tác thêm, xóa  hoặc chỉnh sửa board game:<br /> Thông tin mô tả về boardgame, số người chơi, gói mở rộng (DLC), giá cả thuê, giá trị sản phẩm, số lượng của từng  <br /> thành phần trong board game
+|9. | Muốn được xem thông tin của khách hàng : họ và tên, giới tính, địa chỉ, điện thoại, email.
+|10. |Với tư cách là chủ cửa hàng, tôi muốn được thao tác thêm, xóa  hoặc chỉnh sửa board game:<br /> Thông tin mô tả về boardgame, giá cả thuê,số lượng  board game
+|11.|Với tư cách là chủ cửa hàng, muốn biết thông tin cho thuê, trả cũng như các quy định về boardgame.| |
 
 
 ![Biểu đồ không có tiêu đề drawio (2)](https://github.com/Smililyy/Boardgame/assets/96618295/70abf9eb-f350-4026-9f04-dcf4f310691c)
