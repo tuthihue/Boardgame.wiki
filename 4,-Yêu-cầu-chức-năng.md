@@ -7,6 +7,8 @@
 |4. | Quản lí khách hàng|Thông tin khách hàng bao gồm: Họ tên, giới tính, ngày sinh, CCCD, số điện thoại, email, <br /> tài khoản, mật khẩu, tổng tiền nạp. Các thao tác của admin: thêm, xóa, sửa khách hàng. |
 |5. | Quản lí công cụ tìm kiếm| Các thao tác: thêm, xóa, sửa các tác vụ lọc, tìm kiếm về:  <br />* Khách hàng: theo tên, email,...  <br />*  Sản phẩm: theo mã sản phẩm, tên sản phẩm,.. <br /> * Đơn hàng: mã đơn hàng, tên người thuê,…|
 |6. | Quản lí đơn thuê Boardgame| Các thao tác: tạo đơn hàng, cập nhất trạng thái đơn. <br /> Chức năng quản lý thuê board game cho chủ cửa hàng giúp quản lý các hoạt động liên quan đến việc cho thuê và quản lý board game trong cửa hàng. |
+|7. | Quản lí đơn trả Boardgame| Các thao tác: tìm kiếm đơn trả boardgame, chức năng trả boardgame. <br /> Chức năng quản lý trả board game cho chủ cửa hàng giúp quản lý quá trình trả lại board game từ khách hàng sau khi thuê. |
+|8. | Quản lí quy định thuê Boardgame| Đáp ứng các yêu cầu quy định của việc thuê boardgame. <br /> Quản lý quy định thuê boardgame giúp cho chủ cửa hàng quản lí những quy tắc và điều khoản mà khách hàng phải tuân thủ khi thuê board game.
 
 ## Yêu cầu của khách hàng:
 |STT| Yêu cầu         |Mô tả                                                                      | Ghi chú                          |
