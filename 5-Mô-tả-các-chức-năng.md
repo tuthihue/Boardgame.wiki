@@ -1,5 +1,7 @@
 # User story mà tính năng này giải quyết:
 
+ ## Khách hàng : 
+
 ## 1 Giao diện website 
 
 [5.1 Giao diện website](https://github.com/Smililyy/Boardgame/wiki/5.1--Giao-di%E1%BB%87n-website)
@@ -32,5 +34,6 @@ Với tư cách là khách hàng, tôi muốn được gửi báo giá, gửi ch
 
 Với tư cách khách hàng, tôi muốn biết các quy định khi thuê một boardgame tại cửa hàng.
 
+## Chủ cửa hàng: 
 
 
