@@ -17,3 +17,29 @@ Sau khi tìm kiếm sản phẩm bằng một trong hai cách đã nêu trên đ
 
   * Hoặc tìm kiếm tên sản phẩm ngay trên thanh tìm kiếm
 
+![image](https://github.com/Smililyy/Boardgame/assets/105010197/0782249a-ea2e-44c4-8721-15e4b5487e86)
+
+Sau khi đã thực hiện việc tìm kiếm sản phẩm, trang web sẽ tiến đến trang gồm: 
+
+![image](https://github.com/Smililyy/Boardgame/assets/105010197/6cab6b06-8e64-46b5-a61d-e24c117d19bc)
+
+  * Tên sản phẩm 
+![image](https://github.com/Smililyy/Boardgame/assets/105010197/ff5f8ef2-75e9-4ac2-a1f9-0acfa1087815)
+  * Số lượng 
+![image](https://github.com/Smililyy/Boardgame/assets/105010197/b5c3d8f9-bc40-4de6-ad7c-b4dc7ddd0266)
+  * Thêm vào giỏ hàng
+![image](https://github.com/Smililyy/Boardgame/assets/105010197/ebba9008-4030-44ea-97b0-95ee86ffbd65)
+
+Sau khi nhập vào "Thêm vào giỏ hàng" trang web đã chuyển đến trang gồm:
+  * Sản phẩm: là mặt hàng mà khách hàng đã chọn
+![image](https://github.com/Smililyy/Boardgame/assets/105010197/4978cdbf-2899-4aae-bac8-97a0de782822)
+  * Giá sản phẩm
+![image](https://github.com/Smililyy/Boardgame/assets/105010197/b4e778c1-8ec7-40f1-af04-65a58ef7cd62)
+  * Số lượng
+![image](https://github.com/Smililyy/Boardgame/assets/105010197/eacdb3c1-6b77-4d71-9032-9f8be022d8ed)
+
+
+
+
+
+
