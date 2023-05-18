@@ -2,7 +2,7 @@
 
 ## 1 Giao diện website 
 
-Với tư cách là khách hàng, tôi muốn hiển thị những game hot(nhiều lượt thuê), khuyến mãi(giảm giá ví dụ 20%) ở trang đầu tiên và dễ nhìn thấy, và xem được những ưu đãi riêng của mình.
+[5.1 Giao diện website](https://github.com/Smililyy/Boardgame/wiki/5.1--Giao-di%E1%BB%87n-website)
 
 Với tư cách khách hàng chơi boardgame, tôi muốn thường xuyên cập nhật thông tin sản phẩm boardgame hot và mới nhất.
 
