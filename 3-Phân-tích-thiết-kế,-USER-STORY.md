@@ -26,7 +26,7 @@ link chỉnh sửa: https://drive.google.com/file/d/1yxjxzGvio0n1xXx9BUuA2JYGpQl
 |STT|Mô tả | Ghi chú |
 |---|--------------------------|----------------------------------------|
 |1. |Với tư cách là khách hàng, tôi muốn mình có thể đăng ký / đăng nhập/xem/ chỉnh sửa thông tin cá nhân của mình: Tên, giới tính, ngày sinh, CMND / CCCD, Số điện thoại, Địa chỉ.||
-|2. |Với tư cách là khách hàng, tôi muốn xem thông tin của BoardGame,  tên game, giá thuê, số người chơi, độ tuổi, thể loại ,số lượng, thời lượng chơi, tình trạng (còn hàng hay đã hết), số điểm quy đổi của từng loại boardgame||
+|2. |Với tư cách khách hàng, tôi muốn có thể tìm kiếm sản phẩm boardgame bằng thanh tìm kiếm.||
 |3. |Với tư cách là khách hàng tôi muốn gửi feedback và đánh giá chất lượng sản phẩm bên cạnh đó cũng có thể xem được các đánh giá, reviews về sản phẩm của những người thuê khác.||
 |4. |Với tư cách là khách hàng tôi muốn có một vị trí hỗ trợ khách hàng bao gồm (số điện thoại hoặc email để có thể gửi những vấn đề tôi gặp phải ).||
 |5. |Với tư cách là khách hàng, tôi muốn hiển thị những game hot(nhiều lượt thuê), khuyến mãi(giảm giá ví dụ 20%) ở trang đầu tiên và dễ nhìn thấy, và xem được những ưu đãi riêng của mình.||
