@@ -30,6 +30,7 @@
 ## 4 Tính năng thêm sản phẩm vào giỏ hàng
 
   * **US.11** Với tư cách là khách hàng, tôi muốn thêm các sản phẩm vào giỏ hàng của mình
+
 [5.8 Chức năng thêm sản phẩm](https://github.com/Smililyy/Boardgame/wiki/5.8-Ch%E1%BB%A9c-n%C4%83ng-th%C3%AAm-s%E1%BA%A3n-ph%E1%BA%A9m-v%C3%A0o-gi%E1%BB%8F-h%C3%A0ng)
 
 ## 5 Tính năng thuê, hỗ trợ và feedback với website
@@ -42,6 +43,31 @@ Với tư cách là khách hàng, tôi muốn được gửi báo giá, gửi ch
 
 Với tư cách khách hàng, tôi muốn biết các quy định khi thuê một boardgame tại cửa hàng.
 
-## Chủ cửa hàng: 
+  ## Chủ cửa hàng: 
 
+## 1 Đăng nhập, giao diện của chủ cửa hàng: 
+  * **US.1** Với tư cách chủ cửa hàng, muốn đăng nhập tài khoản admin để quản lí.
+
+[5.9 Tính năng đăng nhập, giao diện chủ cửa hàng](https://github.com/Smililyy/Boardgame/wiki/5.9-T%C3%ADnh-n%C4%83ng-%C4%91%C4%83ng-nh%E1%BA%ADp,-Giao-di%E1%BB%87n-d%C3%A0nh-cho-ch%E1%BB%A7-c%E1%BB%ADa-h%C3%A0ng)
+
+## 2 Tính năng quản lý khách hàng:
+  * **US.2** Với tư cách chủ cửa hàng, muốn cập nhật thông tin các khách hàng đã sử dụng dịch vụ của cửa hàng.
+  
+  * **US.9** Với tư cách chủ cửa hàng, muốn được xem thông tin của khách hàng : họ và tên, địa chỉ, điện thoại, email.
+
+[5.10 Tính năng quản lí khách hàng](https://github.com/Smililyy/Boardgame/wiki/5.10-Qu%E1%BA%A3n-l%C3%AD-kh%C3%A1ch-h%C3%A0ng)
+
+## 3 Tính năng quản lí sản phẩm: 
+  * **US.10** Với tư cách là chủ cửa hàng, tôi muốn được thao tác thêm, xóa hoặc chỉnh sửa board game: Thông tin mô tả về boardgame, giá cả thuê, số lượng 
+  [5.11 Tính năng quản lí sản phẩm](https://github.com/Smililyy/Boardgame/wiki/5.11-Qu%E1%BA%A3n-l%C3%AD-s%E1%BA%A3n-ph%E1%BA%A9m)
+
+## 4 Tính năng thuê, trả và quy định về boardgame
+  * **US.11** Với tư cách là chủ cửa hàng, muốn biết thông tin cho thuê, trả cũng như các quy định về boardgame.
+
+[5.12 Quản lí đơn thuê Boardgame](https://github.com/Smililyy/Boardgame/wiki/5.12-Qu%E1%BA%A3n-l%C3%BD-%C4%91%C6%A1n-thu%C3%AA-BoardGame)
+  
+[5.13 Quản lí đơn trả Boardgame](https://github.com/Smililyy/Boardgame/wiki/5.12-Qu%E1%BA%A3n-l%C3%BD-%C4%91%C6%A1n-thu%C3%AA-BoardGame)
+
+[5.14 Quản lí quy định thuê Boardgame](https://github.com/Smililyy/Boardgame/wiki/5.12-Qu%E1%BA%A3n-l%C3%BD-%C4%91%C6%A1n-thu%C3%AA-BoardGame)
+  
 
