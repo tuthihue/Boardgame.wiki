@@ -14,7 +14,9 @@
   * **US.1** Với tư cách là khách hàng, tôi muốn mình có thể đăng nhập/ cập nhật/ chỉnh sửa thông tin cá nhân của mình: tên, số điện thoại, email.
 
 [5.2 Chức năng đăng nhập khách hàng ](https://github.com/Smililyy/Boardgame/wiki/5.10-Ch%E1%BB%A9c-n%C4%83ng-%C4%91%C4%83ng-nh%E1%BA%ADp)
+
 [5.3 Chức năng quên mật khẩu](https://github.com/Smililyy/Boardgame/wiki/5.3-Ch%E1%BB%A9c-n%C4%83ng-qu%C3%AAn-m%E1%BA%ADt-kh%E1%BA%A9u)
+
 [5.4 Cập nhật thông tin khách hàng](https://github.com/Smililyy/Boardgame/wiki/5.8-C%E1%BA%ADp-nh%E1%BA%ADt-th%C3%B4ng-tin-kh%C3%A1ch-h%C3%A0ng)
 
 ## 3 Tính năng tìm kiếm và lọc sản phẩm
