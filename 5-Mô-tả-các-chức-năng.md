@@ -71,6 +71,6 @@ Với tư cách khách hàng, tôi muốn biết các quy định khi thuê mộ
   
 [5.13 Quản lí đơn trả Boardgame](https://github.com/Smililyy/Boardgame/wiki/5.12-Qu%E1%BA%A3n-l%C3%BD-%C4%91%C6%A1n-thu%C3%AA-BoardGame)
 
-[5.14 Quản lí quy định thuê Boardgame](https://github.com/Smililyy/Boardgame/wiki/5.12-Qu%E1%BA%A3n-l%C3%BD-%C4%91%C6%A1n-thu%C3%AA-BoardGame)
+
   
 
