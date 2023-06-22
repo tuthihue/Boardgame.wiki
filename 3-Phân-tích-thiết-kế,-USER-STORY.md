@@ -13,16 +13,9 @@
 |10. |Với tư cách là chủ cửa hàng, tôi muốn được thao tác thêm, xóa  hoặc chỉnh sửa board game:<br /> Thông tin mô tả về boardgame, giá cả thuê,số lượng  board game
 |11.|Với tư cách là chủ cửa hàng, muốn biết thông tin cho thuê, trả cũng như các quy định về boardgame.| |
 
-
-![Biểu đồ không có tiêu đề drawio (2)](https://github.com/Smililyy/Boardgame/assets/96618295/70abf9eb-f350-4026-9f04-dcf4f310691c)
-link chỉnh sửa: https://drive.google.com/file/d/15wi3aVcIsPrFkpy7m-rJ2sAktJdoRYlE/view?usp=sharing
-
-link xuất bản đồ thị: https://viewer.diagrams.net/index.html?tags=%7B%7D&highlight=0000ff&edit=_blank&layers=1&nav=1#G15wi3aVcIsPrFkpy7m-rJ2sAktJdoRYlE 
+![image](https://github.com/Smililyy/Boardgame/assets/92870027/8a85b025-38ec-42b4-af3c-73fab3f14616)
 
 
-![Use case khách hàng drawio](https://github.com/Smililyy/Boardgame/assets/96618295/bc5b4be4-6dbc-4a35-bff3-e6ffd0c0f29f)
-link xuất bản: https://viewer.diagrams.net/?tags=%7B%7D&highlight=0000ff&edit=_blank&layers=1&nav=1&title=Use%20case%20kh%C3%A1ch%20h%C3%A0ng#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D1yxjxzGvio0n1xXx9BUuA2JYGpQlPqdgc%26export%3Ddownload
-link chỉnh sửa: https://drive.google.com/file/d/1yxjxzGvio0n1xXx9BUuA2JYGpQlPqdgc/view?usp=sharing
 # User story Khách hàng
 |STT|Mô tả | Ghi chú |
 |---|--------------------------|----------------------------------------|
