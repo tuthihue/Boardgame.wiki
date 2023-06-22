@@ -17,7 +17,7 @@
 |2. |Tìm kiếm board game|Khách hàng có thể tìm kiếm các tựa game theo tên, mã game(mã sản phẩm) <br /> để có thể tìm được tên game mong muốn nhanh nhất có thể.|
 |3. | Đăng nhập, đăng xuất| Khách hàng sẽ đăng nhập bằng tài khoản( hoặc email) và mật khẩu để có thể đăng nhập.|
 |4. | Cập nhật thông tin  | Khách hàng sẽ vào phần profile để được cập nhật( thêm, xóa, chỉnh sửa) thông tin <br /> hoặc đổi số điện thoại, mật khẩu|
-|5. | Lọc board game      | Khách hàng sẽ được sử dụng công cụ lọc game để có thể kiếm những trò chơi phù hợp với yêu cầu  <br /> và lọc sẽ theo : thể loại, số lượng người chơi, giá|
+|5. | Lọc board game      | Khách hàng sẽ được sử dụng công cụ lọc game để có thể kiếm những trò chơi phù hợp với yêu cầu và lọc sẽ theo : thể loại, số lượng người chơi, giá|
 |6. | Xem thông tin game  | Sau khi click vào Board Game khách hàng có thể xem được những thông tin như:  <br /> Tên game, giá thuê,  số người chơi, độ tuổi, thể loại ,số lượng, thời lượng chơi, tình trạng (còn hàng hay đã hết), số điểm quy đổi của từng loại boardgame <br />(là số điểm tích lũy của khách hàng sau khi nạp tiền: 10k= 1 point).|
 |7. | Hỗ trợ khách hàng   | Khách hàng sẽ liên hệ qua số điện thoại hoặc email để thông báo về việc muốn <br /> tư vấn hay báo cáo về vần đề đang gặp phải. Thường thì liên lạc qua số điện thoại sẽ được giải quyết nhanh hơn email.
 |8. | Xem lại lịch sử thuê,<br /> số điểm tích lũy| Sau khi khách hàng thuê thành công game lịch sử sẽ được lưu lại về các thông tin như:<br /> tên game, tên người thuê, giá thuê, ngày thuê.<br /> Về số điểm tích lũy sau khi khách hàng nạp thành công 1 lần hệ thông sẽ tự động tính điểm tích lũy: 10k= 1 point <br />. Từ đó khách hàng sẽ xem được thông tin như: ngày nạp, số tiền nạp, số điểm tương ứng.|
